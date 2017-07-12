@@ -2,7 +2,7 @@ Welcome to the Trashbot wiki!
 
 Trashbot is my first attempt at building something using Arduino compatible microprocessors. 
 
-Why Trashbot? It's made of trash: an old kimchi bucket and a cardboard box for a body, and a takeaway container for a head.
+Why Trashbot? It's made of trash: an old kimchi bucket and a cardboard box for a body, a takeaway container for a head and some bits and pieces holding it all together.
 
 What does it do? At the moment it demonstrates most of its functionality:
 * listens for a tone within a range of frequencies
